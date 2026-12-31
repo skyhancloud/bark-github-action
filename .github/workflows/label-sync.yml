@@ -16,7 +16,7 @@ permissions:
 jobs:
   label-sync:
     name: Label sync
-    runs-on: ubuntu-latest
+    runs-on: instabox-medium
     if: github.repository_owner == 'skyhancloud'
     steps:
       - name: Checkout repository
